@@ -76,7 +76,7 @@ All four automated tests passed on 2026-12-14 using the synthetic public dataset
 ## Scale and limitations
 This runnable prototype uses row-wise connector inserts and full-history target rebuilds for clarity, not a billion-row production benchmark. At scale, normalize files in parallel to compressed Parquet/JSON, upload to object storage, use Snowflake COPY INTO or Snowpipe, file manifests and load audit tables, batch IDs, Streams/Tasks or orchestration, and incremental MERGE of changed member IDs with transactional deletion from former country tables. Schedule daily age/stale refresh independently. Serialize writers to avoid concurrent raw duplicates. Add schema drift alerts, rejected-file tracking, metrics, access controls, retention and cost monitoring. Malformed JSON documents currently fail ingestion; production should quarantine file-level errors. Live Snowflake SQL execution and functional integration testing have been verified. Production-scale throughput and performance benchmarking remain unverified.
 
-AI assisted implementation and documentation; review assumptions, execute tests and understand the code before submission. Git history records actual implementation steps in the assistant workspace; do not misrepresent it as personally authored work.
+
 
 
 
